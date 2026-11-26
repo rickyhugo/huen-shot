@@ -59,4 +59,4 @@ Install the pre-commit and commit-msg hooks once. Linked worktrees share them.
 mise exec -- hk install --mise
 ```
 
-The pre-commit hook runs the same checks on staged files. The commit-msg hook requires a Conventional Commit title, such as `fix: handle empty input`.
+The pre-commit hook runs the same checks on staged files and runs `zig build test` when code or `mise.toml` changes. The commit-msg hook requires a Conventional Commit title, such as `fix: handle empty input`.
