@@ -35,8 +35,5 @@ steps {
     glob = List("*.zig", "*.c", "*.m", "*.mm", "*.h", "*.lua")
     check = "mise exec -- lua scripts/check-names.lua {{files}}"
   }
-  ["lua-syntax"] {
-    glob = "*.lua"
-    check = "mise exec -- luac -p {{files}}"
-  }
+  ["luacheck"] = Builtins.luacheck
 }
